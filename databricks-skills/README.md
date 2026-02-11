@@ -35,6 +35,7 @@ cp -r ai-dev-kit/databricks-skills/agent-bricks .claude/skills/
 ### 🤖 AI & Agents
 - **agent-bricks** - Knowledge Assistants, Genie Spaces, Multi-Agent Supervisors
 - **databricks-genie** - Genie Spaces: create, curate, and query via Conversation API
+- **improve-genie-space** - Optimize your Genie Space based on best practices and benchmark analysis
 - **model-serving** - Deploy MLflow models and AI agents to endpoints
 - **unstructured-pdf-generation** - Generate synthetic PDFs for RAG
 - **vector-search** - Vector similarity search for RAG and semantic search
